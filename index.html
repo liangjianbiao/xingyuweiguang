@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星屿微光 · 女大学生治愈成长网站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="site-header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">✧</span>
+                    <span class="logo-text">星屿微光</span>
+                </div>
+                <nav class="main-nav">
+                    <a href="#home" class="nav-item active">首页</a>
+                    <a href="#test" class="nav-item">心理测试</a>
+                    <a href="#treehole" class="nav-item">情绪树洞</a>
+                    <a href="#growth" class="nav-item">成长干货</a>
+                </nav>
+                <div class="header-right">
+                    <button class="btn-login">登录</button>
+                </div>
+            </div>
+        </header>
+
+        <main id="home" class="page-section active">
+            <section class="hero-section">
+                <div class="hero-slogan">
+                    <h1>少女自有星光，迷茫也会向阳</h1>
+                    <p>这里是专属于你的治愈小天地，在这里你可以放下焦虑，拥抱真实的自己 ✨</p>
+                </div>
+            </section>
+
+            <section class="carousel-section">
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide active">
+                            <div class="slide-content">
+                                <div class="slide-text">
+                                    <h3>学业解压</h3>
+                                    <p>别让学业压力压垮了你，每一次努力都在靠近更好的自己 💪</p>
+                                </div>
+                                <div class="slide-image" style="background: linear-gradient(135deg, #FFE5EC 0%, #FFF5F7 100%);">
+                                    <span class="emoji">📚</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <div class="slide-text">
+                                    <h3>情绪自愈</h3>
+                                    <p>允许自己难过，然后温柔地把自己捡起来 🌸</p>
+                                </div>
+                                <div class="slide-image" style="background: linear-gradient(135deg, #E8F4F8 0%, #F0F9FF 100%);">
+                                    <span class="emoji">🌙</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <div class="slide-text">
+                                    <h3>恋爱清醒</h3>
+                                    <p>先学会爱自己，再去拥抱别人，你值得被温柔以待 💕</p>
+                                </div>
+                                <div class="slide-image" style="background: linear-gradient(135deg, #FFE8F0 0%, #FFF5F8 100%);">
+                                    <span class="emoji">💕</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <div class="slide-text">
+                                    <h3>未来规划</h3>
+                                    <p>迷茫不是终点，而是找到方向的起点 🌟</p>
+                                </div>
+                                <div class="slide-image" style="background: linear-gradient(135deg, #E5F0FF 0%, #F5F9FF 100%);">
+                                    <span class="emoji">🚀</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                        <span class="dot" data-index="3"></span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quick-entry-section">
+                <div class="entry-grid">
+                    <div class="entry-card" data-target="test">
+                        <div class="entry-icon" style="background: linear-gradient(135deg, #FFB5C5 0%, #FFECF1 100%);">🧡</div>
+                        <h4>心理测试</h4>
+                        <p>趣味测评，深度了解自己</p>
+                    </div>
+                    <div class="entry-card" data-target="treehole">
+                        <div class="entry-icon" style="background: linear-gradient(135deg, #B5E5FF 0%, #ECF7FF 100%);">💬</div>
+                        <h4>情绪树洞</h4>
+                        <p>匿名倾诉，暖心留言</p>
+                    </div>
+                    <div class="entry-card" data-target="growth">
+                        <div class="entry-icon" style="background: linear-gradient(135deg, #C5FFD5 0%, #F0FFF5 100%);">📝</div>
+                        <h4>成长干货</h4>
+                        <p>学姐分享，实用tips</p>
+                    </div>
+                    <div class="entry-card" data-target="fashion">
+                        <div class="entry-icon" style="background: linear-gradient(135deg, #FFE5B5 0%, #FFF9EC 100%);">👗</div>
+                        <h4>穿搭小记</h4>
+                        <p>穿搭美妆，轻科普</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="daily-quote-section">
+                <div class="quote-card">
+                    <div class="quote-icon">🌼</div>
+                    <div class="quote-content">
+                        <p id="daily-quote">"你不必很厉害才开始，你开始了才很厉害 💫"</p>
+                        <span class="quote-source">—— 星屿微光</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <section id="test" class="page-section">
+            <div class="section-header">
+                <h2>趣味心理测试</h2>
+                <p>图文答题，一键出精美结果报告 ✨</p>
+            </div>
+
+            <div class="test-category">
+                <h3 class="category-title">🌸 情绪治愈类</h3>
+                <div class="test-grid">
+                    <div class="test-card" data-test="confusion">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFB5C5 0%, #FFE5EC 100%);">
+                            <span class="test-emoji">🔮</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>你的内心迷茫等级测试</h4>
+                            <p>测测你现在迷茫到什么程度了~</p>
+                            <span class="test-count">12道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="burnout">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #B5D8FF 0%, #E5F0FF 100%);">
+                            <span class="test-emoji">⚡</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>当代女大学生内耗程度自测</h4>
+                            <p>你是不是也想太多了？</p>
+                            <span class="test-count">15道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="recovery">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #C5FFD5 0%, #E5FFE8 100%);">
+                            <span class="test-emoji">💚</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>你的情绪自愈力有多强</h4>
+                            <p>不开心的时候，你多久能好起来？</p>
+                            <span class="test-count">10道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="gentle">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFE5B5 0%, #FFF5E5 100%);">
+                            <span class="test-emoji">🌸</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>隐藏性格温柔度测评</h4>
+                            <p>你的温柔藏在哪里呢~</p>
+                            <span class="test-count">12道题</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="test-category">
+                <h3 class="category-title">🌟 成长择业类</h3>
+                <div class="test-grid">
+                    <div class="test-card" data-test="direction">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #E5D5FF 0%, #F5EBFF 100%);">
+                            <span class="test-emoji">🧭</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>最适合你的大学发展方向</h4>
+                            <p>学业/社交/兴趣，你应该侧重哪个？</p>
+                            <span class="test-count">14道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="talent">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFD5E5 0%,#FFF0F5 100%);">
+                            <span class="test-emoji">⭐</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>未来职业天赋精准测试</h4>
+                            <p>发现你的隐藏天赋~</p>
+                            <span class="test-count">16道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="choice">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #D5F0FF 0%, #EBF9FF 100%);">
+                            <span class="test-emoji">⚖️</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>考研/实习/摆烂心态抉择测试</h4>
+                            <p>你现在最需要什么？</p>
+                            <span class="test-count">10道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="awake">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFFFD5 0%, #FFFFF0 100%);">
+                            <span class="test-emoji">💡</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>你的独立清醒值打分</h4>
+                            <p>你是人间清醒还是迷糊小可爱？</p>
+                            <span class="test-count">12道题</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="test-category">
+                <h3 class="category-title">💕 人际恋爱类</h3>
+                <div class="test-grid">
+                    <div class="test-card" data-test="lovebrain">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFC5D5 0%, #FFECF1 100%);">
+                            <span class="test-emoji">🧠</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>恋爱清醒脑测试</h4>
+                            <p>拒绝恋爱脑！你是恋爱脑吗？</p>
+                            <span class="test-count">15道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="social">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #B5FFEC 0%, #E5FFF9 100%);">
+                            <span class="test-emoji">👯</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>社交性格人缘测试</h4>
+                            <p>你在朋友圈里是什么性格？</p>
+                            <span class="test-count">14道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="bestie">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #FFD5B5 0%, #FFF5EB 100%);">
+                            <span class="test-emoji">👭</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>闺蜜相处默契度趣味测</h4>
+                            <p>你和她到底有多默契？</p>
+                            <span class="test-count">10道题</span>
+                        </div>
+                    </div>
+                    <div class="test-card" data-test="attract">
+                        <div class="test-cover" style="background: linear-gradient(135deg, #E5B5FF 0%, #F5EBFF 100%);">
+                            <span class="test-emoji">💫</span>
+                        </div>
+                        <div class="test-info">
+                            <h4>你容易被哪种人吸引</h4>
+                            <p>你的理想型是什么样的？</p>
+                            <span class="test-count">12道题</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="treehole" class="page-section">
+            <div class="section-header">
+                <h2>情绪树洞 · 秘密心事屋</h2>
+                <p>这里是安全的角落，匿名倾诉，暖心治愈 🌙</p>
+            </div>
+
+            <div class="treehole-container">
+                <div class="treehole-main">
+                    <div class="post-form">
+                        <textarea id="post-content" placeholder="在这里写下你的心事吧~ 倾诉是一种勇气 💭"></textarea>
+                        <button id="btn-post" class="btn-primary">发布心事</button>
+                    </div>
+
+                    <div class="posts-list" id="posts-list">
+                        <div class="post-card">
+                            <div class="post-header">
+                                <span class="post-author">匿名星友 #1523</span>
+                                <span class="post-time">2小时前</span>
+                            </div>
+                            <div class="post-content">
+                                室友每天晚上都打电话到凌晨两点，说了很多次都没用，我真的好累...大三了还要忍受这个，感觉自己都要神经衰弱了😢
+                            </div>
+                            <div class="post-actions">
+                                <button class="btn-like">💗 42</button>
+                                <button class="btn-reply">💬 回复</button>
+                            </div>
+                            <div class="post-replies">
+                                <div class="reply-item">
+                                    <span class="reply-author">匿名学姐 #0872</span>
+                                    <p>心疼你...可以试试找辅导员反映一下，或者买耳塞，真的不行的话就申请换宿舍吧，你值得一个好睡眠！</p>
+                                </div>
+                                <div class="reply-item">
+                                    <span class="reply-author">匿名星友 #2091</span>
+                                    <p>同感！我室友也是，建议你先沟通，实在不行再找老师</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="post-card">
+                            <div class="post-header">
+                                <span class="post-author">匿名星友 #3201</span>
+                                <span class="post-time">5小时前</span>
+                            </div>
+                            <div class="post-content">
+                                喜欢了一个学长两年，终于鼓起勇气表白，结果他说他有女朋友了...我是不是很傻啊 😭
+                            </div>
+                            <div class="post-actions">
+                                <button class="btn-like">💗 128</button>
+                                <button class="btn-reply">💬 回复</button>
+                            </div>
+                            <div class="post-replies">
+                                <div class="reply-item">
+                                    <span class="reply-author">匿名星友 #1044</span>
+                                    <p>不傻！喜欢一个人从来不是傻，是你很勇敢啊。他没福气，我们都会遇到对的人的 💕</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="post-card">
+                            <div class="post-header">
+                                <span class="post-author">匿名星友 #0892</span>
+                                <span class="post-time">昨天</span>
+                            </div>
+                            <div class="post-content">
+                                二本院校，身边的人都在摆烂，我也不想卷但又不敢完全躺平，每天都很焦虑...不知道自己想要什么，很迷茫 😔
+                            </div>
+                            <div class="post-actions">
+                                <button class="btn-like">💗 256</button>
+                                <button class="btn-reply">💬 回复</button>
+                            </div>
+                            <div class="post-replies">
+                                <div class="reply-item">
+                                    <span class="reply-author">匿名学姐 #2156</span>
+                                    <p>我也是二本的！其实学历只是起点，不是终点。我现在毕业两年了，回头看，那些努力考证的日子真的很值。想清楚自己要什么，比盲目卷重要多了 🌟</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="treehole-sidebar">
+                    <div class="sidebar-card">
+                        <h4>🌙 树洞公约</h4>
+                        <ul>
+                            <li>这里绝对保护你的隐私</li>
+                            <li>禁止人身攻击和网络暴力</li>
+                            <li>拒绝无脑喷子和杠精</li>
+                            <li>温暖治愈，拒绝丧文化</li>
+                            <li>发现美好，传递温暖</li>
+                        </ul>
+                    </div>
+                    <div class="sidebar-card">
+                        <h4>💝 暖心通道</h4>
+                        <p>如果实在很难受，可以找专业心理咨询：</p>
+                        <p class="hotline">全国心理援助热线：400-161-9995</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="growth" class="page-section">
+            <div class="section-header">
+                <h2>成长干货</h2>
+                <p>学姐分享，实用 tips 📝</p>
+            </div>
+            <div class="growth-grid">
+                <div class="growth-card">
+                    <div class="growth-cover" style="background: linear-gradient(135deg, #FFE5EC 0%, #FFF5F7 100%);">
+                        <span class="growth-emoji">📚</span>
+                    </div>
+                    <div class="growth-content">
+                        <span class="growth-tag">学业</span>
+                        <h4>学姐亲授：我是如何从年级倒数逆袭到保研的</h4>
+                        <p>大学四年，我踩过的坑和走过的路，纯干货分享...</p>
+                        <div class="growth-meta">
+                            <span>👀 2.3万阅读</span>
+                            <span>💗 1.2k收藏</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-cover" style="background: linear-gradient(135deg, #E5F0FF 0%, #F5F9FF 100%);">
+                        <span class="growth-emoji">💼</span>
+                    </div>
+                    <div class="growth-content">
+                        <span class="growth-tag">实习</span>
+                        <h4>大学生实习避坑指南｜收到offer前一定要看</h4>
+                        <p>从简历到面试，从实习到转正，这些坑千万不要踩...</p>
+                        <div class="growth-meta">
+                            <span>👀 1.8万阅读</span>
+                            <span>💗 980收藏</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-cover" style="background: linear-gradient(135deg, #FFF5E5 0%, #FFF9F0 100%);">
+                        <span class="growth-emoji">💰</span>
+                    </div>
+                    <div class="growth-content">
+                        <span class="growth-tag">理财</span>
+                        <h4>女大学生月生活费1500的精致存钱法</h4>
+                        <p>奶茶自由、衣服自由、旅行自由...我是怎么做到的！</p>
+                        <div class="growth-meta">
+                            <span>👀 5.6万阅读</span>
+                            <span>💗 3.2k收藏</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="growth-card">
+                    <div class="growth-cover" style="background: linear-gradient(135deg, #F0FFE5 0%, #F8FFF0 100%);">
+                        <span class="growth-emoji">🏥</span>
+                    </div>
+                    <div class="growth-content">
+                        <span class="growth-tag">健康</span>
+                        <h4>熬夜党必看！拯救秃头少女的护发心得</h4>
+                        <p>作为一个曾经秃到要植发的学姐，血泪教训分享...</p>
+                        <div class="growth-meta">
+                            <span>👀 3.1万阅读</span>
+                            <span>💗 2.1k收藏</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">✧</span>
+                    <span class="logo-text">星屿微光</span>
+                </div>
+                <p class="footer-slogan">少女自有星光，迷茫也会向阳</p>
+                <div class="footer-links">
+                    <a href="#">关于我们</a>
+                    <a href="#">联系邮箱</a>
+                    <a href="#">隐私政策</a>
+                </div>
+                <p class="footer-copyright">© 2024 星屿微光 · 让每个少女都找到属于自己的光</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
